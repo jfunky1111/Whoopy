@@ -1,0 +1,18 @@
+Item,Designator,Part Number / SKU,Manufacturer,Vendor,Qty,Unit Price ($),Total Price ($),Link,Notes
+"Custom X-Frame PCB (97x97mm, 2-Layer, 1.2mm, LeadFree HASL)",PCB1,whoopy_Y22,JLCPCB,JLCPCB,5,1.06,8.6,https://jlcpcb.com/,$5.30 for 5 boards + $3.30 shipping
+ESP32-PICO-MINI-02-N8R2 Wi-Fi/BLE MCU Module,U1,C2980306,Espressif Systems,LCSC,2,5.65,11.3,https://www.lcsc.com/product-detail/C2980306.html,SMD-53P castellated module (1 flight + 1 spare)
+3.3V 500mA LDO Voltage Regulator (SOT-23-5),LDO1,C82942,UMW / Microne,LCSC,5,0.08,0.4,https://www.lcsc.com/product-detail/C82942.html,ME6211C33M5G-N
+N-Channel MOSFET 30V 5.7A (SOT-23),"Q1, Q2, Q3, Q4",C20917,AOS,LCSC,15,0.0788,1.18,https://www.lcsc.com/product-detail/C20917.html,AO3400A motor low-side drivers
+Schottky Flyback Diode 40V 1A (SOD-123),"D1, D2, D3, D4",C8598,JSCJ,LCSC,20,0.0239,0.48,https://www.lcsc.com/product-detail/C8598.html,B5819W SL motor flyback protection
+100uF 6.3V 0805 Ceramic Capacitor,C1,C141660,Samsung Electro-Mechanics,LCSC,5,0.394,1.97,https://www.lcsc.com/product-detail/C141660.html,Bulk VBAT decoupling
+10uF 25V 0805 Ceramic Capacitor,"C2, C3, C4",C15850,Samsung Electro-Mechanics,LCSC,20,0.0222,0.44,https://www.lcsc.com/product-detail/C15850.html,CL21A106KAYNNNE
+1uF 50V 0805 Ceramic Capacitor,C5,C28323,Samsung Electro-Mechanics,LCSC,10,0.0182,0.18,https://www.lcsc.com/product-detail/C28323.html,CL21B105KBFNNNE
+100nF 50V 0805 Ceramic Capacitor,"C6, C7",C49678,YAGEO,LCSC,20,0.0135,0.27,https://www.lcsc.com/product-detail/C49678.html,CC0805KRX7R9BB104
+2.2nF 50V 0805 Ceramic Capacitor,C8,C107146,YAGEO,LCSC,100,0.0088,0.88,https://www.lcsc.com/product-detail/C107146.html,CC0805KRX7R9BB222 (MPU-6050 REGOUT)
+10nF 50V 0805 Ceramic Capacitor,C9,C83170,YAGEO,LCSC,100,0.006,0.6,https://www.lcsc.com/product-detail/C83170.html,CC0805KRX7R9BB103 (MPU-6050 CPOUT)
+10k Ohm 1% 0805 Resistor,"R1, R2, R3, R4, R5, R6",C17414,UNI-ROYAL,LCSC,100,0.004,0.4,https://www.lcsc.com/product-detail/C17414.html,Pull-ups & MOSFET gate pull-downs
+4.7k Ohm 1% 0805 Resistor,"R7, R8",C17673,UNI-ROYAL,LCSC,100,0.004,0.4,https://www.lcsc.com/product-detail/C17673.html,I2C SDA/SCL pull-ups
+100 Ohm 1% 0805 Resistor,"R9, R10, R11, R12",C17408,UNI-ROYAL,LCSC,100,0.004,0.4,https://www.lcsc.com/product-detail/C17408.html,0805W8F1000T5E MOSFET series gate resistors
+LCSC International Shipping (Global Direct Standard Line),SHIP-LCSC,LCSC-SHIP,LCSC,LCSC,1,9.13,9.13,https://www.lcsc.com/,Shipping for all 12 LCSC line items ($16.41 parts + $9.13 shipping = $25.54)
+Hobbypower 8520 Coreless Brushed Motor Set (8.5x20mm + 75mm CW/CCW Props),"M1, M2, M3, M4",B076M7G24G,Hobbypower,Amazon,1,13.99,13.99,https://www.amazon.com/dp/B076M7G24G,4 motors + 4 props + spares (verify active seller price)
+MPU-6050 6-Axis Accel/Gyro Sensor (QFN-24),U2,MPU-6050,TDK InvenSense,On-Hand (Harvested),1,0.0,0.0,https://invensense.tdk.com/products/motion-tracking/6-axis/mpu-6050/,Harvested from existing GY-521 breakout board
