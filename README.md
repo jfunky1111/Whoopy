@@ -33,8 +33,25 @@
 <img width="1466" height="896" alt="image" src="https://github.com/user-attachments/assets/1c742759-8853-4a42-95f1-012c121ebc6b" />
 
 ## BOM
-- 5x Custom X-Frame PCBs (JLCPCB, 1.2 mm LeadFree HASL): $8.60 (incl. shipping)
-- SMD Components (LCSC, ESP32-PICO-MINI-02-N8R2 + passives/MOSFETs/diodes/LDO): $25.54 (incl. shipping)
-- Hobbypower 8520 Motors + 75 mm Props (Amazon ASIN B076M7G24G): ~$14.00
-- MPU-6050 IMU: $0.00 (harvested from existing breakout board)
-- Total: ~$48.14
+|part                                                                      |qty|unit_price|link              |
+|--------------------------------------------------------------------------|---|----------|------------------|
+|Custom X-Frame PCB (97x97mm 2-Layer 1.2mm LeadFree HASL) - whoopy_Y22     |5  |1.06      |https://jlcpcb.com|
+|JLCPCB Shipping                                                           |1  |3.30      |https://jlcpcb.com|
+|ESP32-PICO-MINI-02-N8R2 Wi-Fi/BLE MCU Module (C2980306)                   |2  |5.65      |https://lcsc.com  |
+|ME6211C33M5G-N 3.3V 500mA LDO Regulator SOT-23-5 (C82942)                 |5  |0.08      |https://lcsc.com  |
+|AO3400A N-Channel MOSFET 30V 5.7A SOT-23 (C20917)                         |15 |0.0788    |https://lcsc.com  |
+|B5819W SL Schottky Flyback Diode 40V 1A SOD-123 (C8598)                   |20 |0.0239    |https://lcsc.com  |
+|100uF 6.3V 0805 Ceramic Capacitor (C141660)                               |5  |0.394     |https://lcsc.com  |
+|10uF 25V 0805 Ceramic Capacitor CL21A106KAYNNNE (C15850)                  |20 |0.0222    |https://lcsc.com  |
+|1uF 50V 0805 Ceramic Capacitor CL21B105KBFNNNE (C28323)                   |10 |0.0182    |https://lcsc.com  |
+|100nF 50V 0805 Ceramic Capacitor CC0805KRX7R9BB104 (C49678)               |20 |0.0135    |https://lcsc.com  |
+|2.2nF 50V 0805 Ceramic Capacitor CC0805KRX7R9BB222 (C107146)              |100|0.0088    |https://lcsc.com  |
+|10nF 50V 0805 Ceramic Capacitor CC0805KRX7R9BB103 (C83170)                |100|0.006     |https://lcsc.com  |
+|10k Ohm 1% 0805 Resistor (C17414)                                         |100|0.004     |https://lcsc.com  |
+|4.7k Ohm 1% 0805 Resistor (C17673)                                        |100|0.004     |https://lcsc.com  |
+|100 Ohm 1% 0805 Resistor 0805W8F1000T5E (C17408)                          |100|0.004     |https://lcsc.com  |
+|LCSC Global Direct Standard Line Shipping                                 |1  |9.13      |https://lcsc.com  |
+|Hobbypower 8520 Coreless Brushed Motor Set + 75mm CW/CCW Propellers       |1  |11.98     |https://amazon.com|
+|Amazon Shipping & Estimated Tax                                           |1  |7.99      |https://amazon.com|
+|MPU-6050 6-Axis Accel/Gyro Sensor (Harvested from existing breakout board)|1  |0.00      |https://tdk.com   |
+
