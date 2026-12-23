@@ -1,10 +1,10 @@
 # Whoopy — Ultra-Light 1S ESP32 Micro Quadcopter
 
-An all-in-one (AIO) brushed quadcopter where the **97 × 97 mm PCB is both the flight controller and the structural X-frame**, built for the [Hack Club Throttle](https://hackclub.com) grant.
+An all-in-one (AIO) brushed quadcopter where the 97 × 97 mm PCB is both the flight controller and the structural X-frame.
 
 ---
 
-## Hardware & Frame Specifications
+## Hardware & Frame specs
 
 | Parameter | Specification |
 | :--- | :--- |
@@ -18,18 +18,18 @@ An all-in-one (AIO) brushed quadcopter where the **97 × 97 mm PCB is both the f
 
 ---
 
-## Weight & Thrust Budget
+## Weight & Thrust Budget (estimated)
 
 | Component | Qty | Est. Weight |
 | :--- | :---: | :---: |
 | Custom 1.2 mm FR-4 X-Frame PCB | 1 | ~9.5 g |
-| `8520` Brushed Coreless Motors (`5.0 g` each) | 4 | ~20.0 g |
-| `75 mm` Nylon Propellers (2× CW, 2× CCW) | 4 | ~2.0 g |
+| 8520 Brushed Coreless Motors (5.0 g each) | 4 | ~20.0 g |
+| 75 mm Nylon Propellers (2× CW, 2× CCW) | 4 | ~2.0 g |
 | Onboard SMD Electronics + Wires | 1 set | ~3.0 g |
 | 1S 3.7V 500mAh 35C+ LiPo Battery | 1 | ~13.0 g |
-| **Total All-Up Weight (AUW)** | — | **~47.5 g** |
-| **Max Combined Thrust (4× 8520 @ 75mm)** | — | **~110 g – 130 g** |
-| **Thrust-to-Weight Ratio** | — | **~2.3 : 1 – 2.7 : 1** |
+| Total All-Up Weight (AUW) | — | ~47.5 g |
+| Max Combined Thrust (4× 8520 @ 75mm) | — | ~110 g – 130 g |
+| Thrust-to-Weight Ratio | — | ~2.3 : 1 – 2.7 : 1 |
 
 ---
 
