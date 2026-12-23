@@ -7,7 +7,7 @@
 - IMU: MPU-6050 (I2C @ 0x68)
 - Regulator: ME6211C33M5G-N (3.3V, 500mA LDO)
 - Motor Drivers: 4x AO3400A MOSFETs + 4x B5819W Schottky diodes
-- Motors & Props: 4x 8520 coreless brushed motors (8.5 x 20 mm, 53,000 RPM @ 5V, 1 mm shaft) + 75 mm CW/CCW propellers
+- Motors & Props: 4x 8520 coreless brushed motors + 75 mm CW/CCW propellers
 - PCB Frame: 2-layer FR-4, 97 x 97 mm, 1.2 mm thickness, 7.2 mm arm width, LeadFree HASL
 - Firmware: Flix (okalachev/flix) via Arduino IDE
 
