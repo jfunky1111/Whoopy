@@ -21,6 +21,7 @@
 - 1S 3.7V 500mAh LiPo: ~13.0 g
 - Total All-Up Weight: ~47.5 g
 - Max Combined Thrust: ~110 g - 130 g (~2.5:1 thrust-to-weight)
+<img width="1049" height="403" alt="image" src="https://github.com/user-attachments/assets/2ee73ba8-dba7-48e0-a677-3bf3a43cfeec" />
 
 ## Pinout (ESP32-PICO-MINI-02-N8R2)
 - IO21 (Pin 35): I2C SDA (4.7k pull-up to 3V3)
