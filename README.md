@@ -38,7 +38,7 @@ Every previous drone I tried building ended up too heavy to get off the ground. 
 <img width="1210" height="792" alt="image" src="https://github.com/user-attachments/assets/8cba22b0-c146-40af-83a2-946aa48bd7af" />
 
 ## How to Order
-1. Upload the Gerber ZIP from gerbers/ to JLCPCB and order with **2 layers**, **1.2 mm thickness**, and **LeadFree HASL** surface finish.
+1. Upload the Gerber ZIP from whoopy/production to JLCPCB and order with **2 layers**, **1.2 mm thickness**, and **LeadFree HASL** surface finish.
 2. Upload bom.csv (or add the Cxxxxx part numbers) to LCSC for the ESP32-PICO-MINI-02-N8R2, AO3400A MOSFETs, B5819W diodes, ME6211 LDO, and 0805 resistors/capacitors.
 3. Order the Hobbypower 8520 motor + 75 mm propeller set, 1S 500mAh LiPo batteries, and (if needed) a GY-521 MPU-6050 breakout and 3.3V USB-to-TTL serial adapter from Amazon.
 4. 3D-print 4 copies of the 3-pin motor holder from cad/ in PLA or PETG.
@@ -50,7 +50,7 @@ Every previous drone I tried building ended up too heavy to get off the ground. 
 4. Solder the 1S LiPo battery pigtail to J1 (+ to VBAT, - to GND).
 
 ## How to Flash
-1. Open firmware/flix/flix.ino in the Arduino IDE with the **esp32** board package (ESP32 Dev Module) and **FlixPeriph** library installed.
+1. Open flix/flix.ino in the Arduino IDE with the **esp32** board package (ESP32 Dev Module) and **FlixPeriph** library installed.
 2. Connect a 3.3V USB-to-TTL adapter to the UART pads (3V3 -> 3V3, GND -> GND, TX -> RXD0, RX -> TXD0).
 3. Bridge the BOOT (IO0 to GND) solder jumper with tweezers while powering on the board to enter bootloader mode.
 4. Click **Upload** in Arduino IDE, remove the tweezers, and verify motor spin directions over Serial (mfl, mfr, mrl, mrr) with propellers removed.
