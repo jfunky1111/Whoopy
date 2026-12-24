@@ -3,6 +3,8 @@
 1S ESP32 brushed micro quadcopter where the 97 x 97 mm PCB is both the flight controller and the structural frame.
 <img width="755" height="557" alt="image" src="https://github.com/user-attachments/assets/49b25dd7-9c43-4291-b5dd-f792570ed3cd" />
 
+## Why I Made This
+Every previous drone I tried building ended up too heavy to get off the ground. By combining the flight controller and X-frame into a single 1.2 mm PCB and using 3D-printed 3-pin motor holders, Whoopy cuts out redundant frame weight while keeping all components easy to solder.
 
 ## Hardware Specs
 - MCU: ESP32-PICO-MINI-02-N8R2 (Wi-Fi / ESP-NOW)
@@ -15,11 +17,12 @@
 
 ## Weight & Thrust
 - PCB Frame: ~9.5 g
+- 4x 3D-Printed Motor Holders: ~1.6 g
 - 4x 8520 Motors (5.0 g each): ~20.0 g
 - 4x 75 mm Props: ~2.0 g
 - SMD Electronics + Wires: ~3.0 g
-- 1S 3.7V 500mAh LiPo: ~13.0 g
-- Total All-Up Weight: ~47.5 g
+- 1S 3.7V 500mAh LiPo: ~11.0 g
+- Total All-Up Weight: ~47.1 g
 - Max Combined Thrust: ~110 g - 130 g (~2.5:1 thrust-to-weight)
 <img width="1049" height="403" alt="image" src="https://github.com/user-attachments/assets/2ee73ba8-dba7-48e0-a677-3bf3a43cfeec" />
 
@@ -34,6 +37,23 @@
 - IO0 (Pin 23): Boot mode pad (10k pull-up + solder jumper to GND)
 <img width="1210" height="792" alt="image" src="https://github.com/user-attachments/assets/8cba22b0-c146-40af-83a2-946aa48bd7af" />
 
+## How to Order
+1. Upload the Gerber ZIP from gerbers/ to JLCPCB and order with **2 layers**, **1.2 mm thickness**, and **LeadFree HASL** surface finish.
+2. Upload bom.csv (or add the Cxxxxx part numbers) to LCSC for the ESP32-PICO-MINI-02-N8R2, AO3400A MOSFETs, B5819W diodes, ME6211 LDO, and 0805 resistors/capacitors.
+3. Order the Hobbypower 8520 motor + 75 mm propeller set, 1S 500mAh LiPo batteries, and (if needed) a GY-521 MPU-6050 breakout and 3.3V USB-to-TTL serial adapter from Amazon.
+4. 3D-print 4 copies of the 3-pin motor holder from cad/ in PLA or PETG.
+
+## How to Solder
+1. Apply solder paste to the QFN-24 MPU-6050 pads (harvested from a GY-521 breakout) and ESP32-PICO-MINI-02-N8R2 castellated pads, then reflow with a hot-air gun.
+2. Hand-solder the ME6211 LDO, 4x AO3400A MOSFETs, 4x B5819W diodes (stripe/cathode toward VBAT), and all 0805 resistors and capacitors (C8 = 100nF on REGOUT, C9 = 2.2nF on CPOUT).
+3. Press the 4x 3D-printed motor holders into the 3 mm holes at the arm tips, slide the 8520 motors into the 8.7 mm sleeves, feed the motor wires through the PCB holes, and solder them to the motor pads (+ to VBAT, - to M_NEG).
+4. Solder the 1S LiPo battery pigtail to J1 (+ to VBAT, - to GND).
+
+## How to Flash
+1. Open firmware/flix/flix.ino in the Arduino IDE with the **esp32** board package (ESP32 Dev Module) and **FlixPeriph** library installed.
+2. Connect a 3.3V USB-to-TTL adapter to the UART pads (3V3 -> 3V3, GND -> GND, TX -> RXD0, RX -> TXD0).
+3. Bridge the BOOT (IO0 to GND) solder jumper with tweezers while powering on the board to enter bootloader mode.
+4. Click **Upload** in Arduino IDE, remove the tweezers, and verify motor spin directions over Serial (mfl, mfr, mrl, mrr) with propellers removed.
 
 ## BOM
 |part                                                                      |qty|unit_price|link                                                                                                    |
@@ -58,6 +78,3 @@
 |1S 25C 500MAH 11g batteries                                               |1  |16.99     |https://www.amazon.com/dp/B0DZ6TTT4P?niid=nl_cl_lst_a_1_0&ref_=nl_cl_lst_a_1_0&nrid=6SCA5HNG4ZGS9PX22RDP|
 |MPU-6050 6-Axis Accel/Gyro Sensor (Harvested from existing breakout board)|1  |9.99      |https://www.amazon.com/GY-521-Accelerometer-Gyroscope-Converter-Interface/dp/B0HDTWF4XQ/                |
 |Amazon Shipping & Estimated Tax                                           |1  |2.80      |https://www.amazon.com/dp/B076M7G24G                                                                    |
-
-
-
