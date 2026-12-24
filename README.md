@@ -1,7 +1,8 @@
 # Whoopy
 
 1S ESP32 brushed micro quadcopter where the 97 x 97 mm PCB is both the flight controller and the structural frame.
-<img width="1473" height="831" alt="image" src="https://github.com/user-attachments/assets/ca7fd4d1-729d-4cab-9604-d1ec8d8818eb" />
+<img width="755" height="557" alt="image" src="https://github.com/user-attachments/assets/49b25dd7-9c43-4291-b5dd-f792570ed3cd" />
+
 
 ## Hardware Specs
 - MCU: ESP32-PICO-MINI-02-N8R2 (Wi-Fi / ESP-NOW)
@@ -30,7 +31,8 @@
 - IO27 (Pin 17): Motor 4 PWM (100R series + 10k pull-down)
 - TXD0 / RXD0 (Pins 31 / 30): External 3.3V UART programming pads
 - IO0 (Pin 23): Boot mode pad (10k pull-up + solder jumper to GND)
-<img width="1466" height="896" alt="image" src="https://github.com/user-attachments/assets/1c742759-8853-4a42-95f1-012c121ebc6b" />
+<img width="1210" height="792" alt="image" src="https://github.com/user-attachments/assets/8cba22b0-c146-40af-83a2-946aa48bd7af" />
+
 
 ## BOM
 |part                                                                      |qty|unit_price|link                                                                                                    |
