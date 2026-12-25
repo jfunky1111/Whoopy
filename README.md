@@ -15,6 +15,9 @@ Every previous drone I tried building ended up too heavy to get off the ground. 
 - PCB Frame: 2-layer FR-4, 97 x 97 mm, 1.2 mm thickness, 7.2 mm arm width, LeadFree HASL
 - Firmware: Flix (okalachev/flix) via Arduino IDE
 
+## Software
+- I used [Flix](https://github.com/okalachev/flix/tree/master/flix) for this project. I changed about 50 lines of setup code to be tailored to my drone's pins and other things. I changed: IMU (imu.ino): Switched from SPI to I2C (imuBus = 1) for the MPU-6050 (imuModel = 3) on pins SDA = 21 and SCL = 22. Motors (motors.ino & config.h): Mapped the 4 PWM outputs to RL = 27, RR = 26, FR = 14, and FL = 13 using standard PWM (ledcAttach / ledcWrite) for the AO3400A MOSFETs. Receiver (flix.ino): Disabled external RC receiver pins (rcRxPin = -1) and enabled ESP-NOW wireless control (wifiMode = W_ESPNOW).
+
 ## Weight & Thrust
 - PCB Frame: ~9.5 g
 - 4x 3D-Printed Motor Holders: ~1.6 g
@@ -41,7 +44,7 @@ Every previous drone I tried building ended up too heavy to get off the ground. 
 1. Upload the Gerber ZIP from whoopy/production to JLCPCB and order with **2 layers**, **1.2 mm thickness**, and **LeadFree HASL** surface finish.
 2. Upload bom.csv (or add the Cxxxxx part numbers) to LCSC for the ESP32-PICO-MINI-02-N8R2, AO3400A MOSFETs, B5819W diodes, ME6211 LDO, and 0805 resistors/capacitors.
 3. Order the Hobbypower 8520 motor + 75 mm propeller set, 1S 500mAh LiPo batteries, and (if needed) a GY-521 MPU-6050 breakout and 3.3V USB-to-TTL serial adapter from Amazon.
-4. 3D-print 4 copies of the 3-pin motor holder from cad/ in PLA or PETG.
+4. 3D-print 4 copies of the 3-pin motor holder from 3d/ in PLA or PETG.
 
 ## How to Solder
 1. Apply solder paste to the QFN-24 MPU-6050 pads (harvested from a GY-521 breakout) and ESP32-PICO-MINI-02-N8R2 castellated pads, then reflow with a hot-air gun.
@@ -77,4 +80,6 @@ Every previous drone I tried building ended up too heavy to get off the ground. 
 |Hobbypower 8520 Coreless Brushed Motor Set + 75mm CW/CCW Propellers       |1  |11.98     |https://www.amazon.com/dp/B076M7G24G                                                                    |
 |1S 25C 500MAH 11g batteries                                               |1  |16.99     |https://www.amazon.com/dp/B0DZ6TTT4P?niid=nl_cl_lst_a_1_0&ref_=nl_cl_lst_a_1_0&nrid=6SCA5HNG4ZGS9PX22RDP|
 |MPU-6050 6-Axis Accel/Gyro Sensor (Harvested from existing breakout board)|1  |9.99      |https://www.amazon.com/GY-521-Accelerometer-Gyroscope-Converter-Interface/dp/B0HDTWF4XQ/                |
+|USB to Serial adapter                                                     |1  |5.99      |https://www.amazon.com/FT232RL-Serial-Adapter-Module-Arduino/dp/B0FHP71BCQ                              |
 |Amazon Shipping & Estimated Tax                                           |1  |2.80      |https://www.amazon.com/dp/B076M7G24G                                                                    |
+
