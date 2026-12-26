@@ -21,6 +21,7 @@ Every previous drone I tried building ended up too heavy to get off the ground. 
 ## Weight & Thrust
 - PCB Frame: ~9.5 g
 - 4x 3D-Printed Motor Holders: ~1.6 g
+  See files [here](https://cad.onshape.com/documents/78351662392c4f43be341751/w/55d65e37b9497c4a8cd4cee6/e/c53a7361f1a4450fe89762aa?renderMode=0&uiState=6b2f2071af305d9394ed7fd5), or in this repo
 - 4x 8520 Motors (5.0 g each): ~20.0 g
 - 4x 75 mm Props: ~2.0 g
 - SMD Electronics + Wires: ~3.0 g
